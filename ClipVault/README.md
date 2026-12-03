@@ -1,31 +1,24 @@
 # ClipVault
 
-Windows 10 剪贴板管理工具，C# + WPF + SQLite。
+Windows 10+ 剪贴板历史管理工具，C# + WPF + SQLite。
+
+完整的项目介绍、功能说明和常见问题见仓库根目录的 [README.md](../README.md)，这里只保留本目录（解决方案目录）的编译速查。
 
 ## 编译要求
 
-- Visual Studio 2022（或 Rider）
-- .NET 8 SDK
-- 目标平台：Windows 10+
+- Windows 10 或更高版本
+- .NET 10 SDK（项目目标框架为 `net10.0-windows`）
+- Visual Studio 2022 或 JetBrains Rider
 
 ## 快速开始
 
-1. 用 Visual Studio 打开 `ClipVault.sln`
-2. 还原 NuGet 包（自动）
-3. **准备图标文件**（见下方说明）
-4. 按 F5 运行
+1. 用 Visual Studio / Rider 打开本目录的 `ClipVault.sln`，或在仓库根目录执行 `dotnet run --project ClipVault/ClipVault/ClipVault.csproj`
+2. NuGet 包会自动还原
+3. 按 `F5` 运行
 
-## 图标文件说明
+## 图标文件
 
-项目引用了两个图标文件，需要手动放置到 `ClipVault/Resources/` 目录：
-
-| 文件 | 用途 |
-|------|------|
-| `icon.ico` | 应用程序图标（窗口标题栏） |
-| `tray.ico` | 系统托盘图标 |
-
-可以使用任意 `.ico` 文件，或用在线工具将 PNG 转换为 ICO。
-两个文件可以相同。
+`icon.ico`（应用图标）和 `tray.ico`（托盘图标）已经放在 `ClipVault/Resources/` 里，无需手动准备；想更换时直接替换这两个文件即可，两者可以相同。
 
 ## 功能快捷键
 
@@ -43,8 +36,10 @@ Windows 10 剪贴板管理工具，C# + WPF + SQLite。
 
 ## NuGet 依赖
 
+以下版本以 `ClipVault/ClipVault.csproj` 实际引用为准：
+
 | 包 | 版本 |
 |----|------|
-| Hardcodet.NotifyIcon.Wpf | 1.1.0 |
-| Microsoft.Data.Sqlite | 8.0.0 |
-| ModernWpf.UI | 0.9.6 |
+| Hardcodet.NotifyIcon.Wpf | 2.0.1 |
+| Microsoft.Data.Sqlite | 9.0.0 |
+| ModernWpfUI | 0.9.6 |
