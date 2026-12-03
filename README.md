@@ -1,5 +1,7 @@
 # ClipVault
 
+[English](README.en.md) | **中文**
+
 Windows 10+ 剪贴板历史管理工具，用 C# + WPF + SQLite 开发。复制过的文本和链接会被自动记录下来，随时用全局快捷键唤出、搜索、点一下就能重新粘贴使用。
 
 > 目前只记录**文本**和**链接**（以 `http://` / `https://` 开头的内容会被自动识别为链接），不记录图片和文件。
@@ -93,7 +95,8 @@ dotnet publish ClipVault/ClipVault/ClipVault.csproj -c Release -r win-x64
 
 ```
 Clipboard/
-├── README.md                  # 本文件（仓库说明）
+├── README.md                  # 本文件（中文说明）
+├── README.en.md               # English documentation
 ├── CODEBUDDY.md               # 给 AI 编程助手的项目指南
 ├── LICENSE                    # MIT 许可证
 └── ClipVault/
